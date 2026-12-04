@@ -131,7 +131,11 @@ function App() {
             {certificateItems.map((item) => (
               <a className="surface block overflow-hidden p-6" href={item.url} target="_blank" rel="noreferrer" key={item.title}>
                 <div className="flex min-h-36 items-center justify-center rounded-lg bg-slate-50 p-4 dark:bg-slate-950">
-                  <img className="h-28 w-28 object-contain" src={item.image} alt={`${item.title} badge`} />
+                  <img
+                    className={item.image === item.url ? 'h-28 w-full object-contain' : 'h-28 w-28 object-contain'}
+                    src={item.image}
+                    alt=""
+                  />
                 </div>
                 <div className="mt-5 flex items-start gap-3">
                   <item.icon className="mt-1 h-5 w-5 shrink-0 text-rose-600 dark:text-rose-300" aria-hidden="true" />

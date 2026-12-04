@@ -23,7 +23,7 @@ export const profile = {
   cv: publicAsset('images/cv-chaibi-abdellah.pdf'),
   highlights: [
     { value: '20+', label: 'Compétences' },
-    { value: '5', label: 'Certifications' },
+    { value: '6', label: 'Certifications' },
     { value: '4', label: 'Projets' },
   ],
 }
@@ -103,6 +103,14 @@ export const skillGroups = [
 ]
 
 export const certificateItems = [
+  {
+    icon: FiAward,
+    title: 'Marketing Digital',
+    issuer: 'OFPPT',
+    image: publicAsset('images/certificate-marketing-digital-ofppt.jpg'),
+    url: publicAsset('images/certificate-marketing-digital-ofppt.jpg'),
+    text: 'Certificat de formation qualifiante · ISTA Kasba Tadla · Juin 2026',
+  },
   {
     icon: FiAward,
     title: 'Python Essentials 1',
